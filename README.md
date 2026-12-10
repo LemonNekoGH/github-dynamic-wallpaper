@@ -1,4 +1,8 @@
 # github-dynamic-wallpaper <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/80x15.png" /></a>
+
+> [!WARNING]
+> 本项目已归档，不再维护。
+
 这是一个动态壁纸，其中包含一个来自 GitHub 的插图，自带时间
 
 ## 效果
